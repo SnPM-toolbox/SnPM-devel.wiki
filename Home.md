@@ -4,4 +4,5 @@ Welcome to the SnPM-devel wiki!
  - Create a new branch called `new_release`
  - Merge in all the updates that will be part of the release using `git merge BRANCH_NAME` where `BRANCH_NAME` is replaced by the name of the branch to be added to that release.
  - Create a pull request from the `new_release` branch and document all the changes in the top comment prefixed with `fix:` for updates that fix an error and `enh:` for other enhancements.
+ - Run the tests as specified in https://github.com/SnPM-toolbox/SnPM-devel#non-regression-testing and copy the test report in a comment in the pull request.
  
