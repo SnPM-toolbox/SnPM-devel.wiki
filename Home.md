@@ -10,3 +10,4 @@ Welcome to the SnPM-devel wiki!
  3. Run the tests as specified in [doc: Non-regression testing](https://github.com/SnPM-toolbox/SnPM-devel#non-regression-testing) and copy the test report in a comment in the pull request.
  4. If any test fails, update the code and iterate 3-4 until all tests pass.
  5. Increment SnPM version number in line 52 of `snpm.m` and add/commit/push this update.
+ 
