@@ -8,5 +8,5 @@ Welcome to the SnPM-devel wiki!
     - `enh:` for other enhancements, 
     - `dev:` for fixes that only impact the GitHub repository and the development process (e.g. pull request templates). 
 
- - Run the tests as specified in https://github.com/SnPM-toolbox/SnPM-devel#non-regression-testing and copy the test report in a comment in the pull request.
+ - Run the tests as specified in [doc: Non-regression testing](https://github.com/SnPM-toolbox/SnPM-devel#non-regression-testing) and copy the test report in a comment in the pull request.
  
