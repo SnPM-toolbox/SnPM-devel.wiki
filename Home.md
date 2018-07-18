@@ -12,3 +12,10 @@ Welcome to the SnPM-devel wiki!
  5. Increment SnPM version number in line 52 of `snpm.m` and add/commit/push this update.
  6. Change the title of the pull request into `Release SnPM X.X.X` where X.X.X if the number of the version to be released.
  7. Merge the pull request into `master`.
+ 8. Go to https://github.com/SnPM-toolbox/SnPM-devel/releases 
+ 9. Click `Draft a new release` and fill in:
+   - Tag version: SnPMX.X.X (where `X.X.X is the actual version)
+   - Target: master (keep default value)
+   - Release title: SnPM X.X.X (where `X.X.X is the actual version)
+   - Describe this release: copy/paste the itemized list from the corresponding merged PR.
+ 9. Click on `Publish release`
