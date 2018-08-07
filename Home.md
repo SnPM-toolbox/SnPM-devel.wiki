@@ -9,7 +9,7 @@ Welcome to the SnPM-devel wiki!
     - `dev:` for fixes that only impact the GitHub repository and the development process (e.g. pull request templates). 
  3. Run the tests as specified in [doc: Non-regression testing](https://github.com/SnPM-toolbox/SnPM-devel#non-regression-testing) and copy the test report in a comment in the pull request.
  4. If any test fails, update the code and iterate 3-4 until all tests pass.
- 5. Increment SnPM version number in line 52 of `snpm.m`, as well as on lines 1, 22 and 23 of `CITATION.CFF`, and add/commit/push this update.
+ 5. Increment SnPM version number in line 52 of `snpm.m`, as well as on lines 1, 22 and 23 of `CITATION.cff`, and add/commit/push this update.
  6. Change the title of the pull request into `Release SnPM X.X.X` where X.X.X if the number of the version to be released.
  7. Merge the pull request into `master`.
  8. Go to https://github.com/SnPM-toolbox/SnPM-devel/releases 
