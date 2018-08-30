@@ -16,7 +16,7 @@ Welcome to the SnPM-devel wiki!
 
  6. Increment SnPM version number in line 52 of `snpm.m`, as well as on lines 1, 22 and 23 of `CITATION.cff`, and add/commit/push this update.
 
- 7. Change the title of the pull request into `Release SnPM X.X.X` where X.X.X if the number of the version to be released.
+ 7. Change the title of the pull request into `SnPM X.X.X` where X.X.X if the number of the version to be released.
 
  8. Merge the pull request into `master`.
 
