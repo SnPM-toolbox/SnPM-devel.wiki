@@ -31,3 +31,5 @@ Welcome to the SnPM-devel wiki!
  11. Click on `Publish release`.
 
  12. Modify link to the `zip` on SnPM website.
+
+ 13. Edit the Download Form to point to the latest release ("SnPM13 Download Form" -> "Settings" -> "Presentation" -> "Confirmation Message")
